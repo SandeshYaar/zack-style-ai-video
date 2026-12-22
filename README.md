@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Veo%203.1-Motion-8A2BE2?style=for-the-badge" alt="Veo 3.1 motion">
 </p>
 <p>
-  <img src="https://img.shields.io/badge/Agent%20Skill-Antigravity%20Code%20%C2%B7%20Codex-d97757?style=for-the-badge" alt="Agent skill">
+  <img src="https://img.shields.io/badge/Agent%20Skill-Antigravity%20%C2%B7%20Codex-d97757?style=for-the-badge" alt="Agent skill">
   <img src="https://img.shields.io/badge/FFmpeg-Assembly-4B8BBE?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg assembly">
   <img src="https://img.shields.io/badge/License-MIT-111111?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="MIT License">
 </p>
@@ -20,7 +20,7 @@
 
 **Zack D Films AI Video Generator** is an agent-native production pipeline for fast, curiosity-driven 3D shorts. Give your coding agent one topic and it can plan the story, build consistent character and anatomy references, render stylized keyframes, animate them, generate narration, and assemble a vertical `final.mp4` with punchy edits.
 
-It runs through the **MuAPI platform** (`api.muapi.ai`) with local **Python** and **ffmpeg**, and can be used from Google Antigravity, Codex, Cursor, Antigravity, or any agent that can follow `SKILL.md`.
+It runs through the **MuAPI platform** (`api.muapi.ai`) with local **Python** and **ffmpeg**, and can be used from Google Antigravity, Codex, Cursor, or any agent that can follow `SKILL.md`.
 
 > **Ask your agent:** “Make me a Zack D Films-style short explaining what happens when you swallow gum.”
 
